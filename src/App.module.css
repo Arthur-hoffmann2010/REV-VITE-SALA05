@@ -1,0 +1,8 @@
+.s1{
+    background-image: ('./assets/images/img1,png');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+    height: auto;
+}
